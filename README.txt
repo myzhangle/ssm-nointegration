@@ -1,0 +1,6 @@
+配置文件被读取细节
+1.springmvc配置文件被web.xml加载，作为一个mvc容器
+2.spring配置文件被web.xml加载，作为一个spring容器
+3.mybatis配置文件被spring配置文件中的DataSource加载
+4.jdbc.properties数据源配置文件被spring配置文件中的DataSource加载
+5.generatorConfig.xml逆向工程配置文件被maven插件加载
